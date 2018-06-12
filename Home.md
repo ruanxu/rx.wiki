@@ -2,4 +2,7 @@
 这个项目是一个orm项目，但是与通常的orm有所不同，它是后端与前端的变体orm，后端目前主要使用C#语言实现的，前端使用javascript进行对接，两种语言在进行orm操作时相似度在90%以上。
 具体文档细节我还在继续完善，后面我会上传视频和文档去解释这个orm项目怎么使用开发。
 你会获得全新的开发体验。
-[rx_orm说明文档](http://api.51moot.cn/rx_orm_document/index.html)
+
+***
+
+[rx_orm说明文档](http://api.51moot.cn/rx``_orm_document/index.html)
