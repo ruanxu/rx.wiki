@@ -5,4 +5,4 @@
 
 ***
 
-[rx_orm说明文档](http://api.51moot.cn/rx``_orm_document/index.html)
+[rx_orm说明文档](http://api.51moot.cn/rx_orm_document/index.html)
